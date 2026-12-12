@@ -1,1 +1,217 @@
+import java.util.*;
+public class Main {
 
+    public static void main(String[] args) {
+//        String s1 = new String("java");
+//        StringBuffer s2 = new StringBuffer("python");
+//        StringBuilder s3 = new StringBuilder("SQL");
+//        s1=s1.concat(" program");
+//
+//        System.out.println(s1);
+//        System.out.println(s2);
+//        System.out.println(s3);
+
+//        String a = "JAVA";
+//        String b = a;
+//        System.out.println("before");
+//        System.out.println(a);
+//        System.out.println(b);
+//        a=a.concat("Lab");
+//        System.out.println("after");
+//        System.out.println(a);
+//        System.out.println(b);
+
+//        String s1 = String.join("-", "red", "blue", "green");
+//        System.out.println(s1);
+
+//        int num = 1234;
+//        String s = String.valueOf(num);
+//        System.out.println(s);
+
+//        String s = "hi";
+//        System.out.println(s.repeat(10));
+
+//        String s = "hello";
+//        char[]  c = s.toCharArray();
+//        System.out.println(c);
+
+//        String s ="";
+//        System.out.println(s.isBlank());
+
+//        String s = "red blue green";
+//        char[] c = s.toCharArray();
+//        System.out.println(Arrays.toString(s.split(" ")));
+//        System.out.println(Arrays.toString(c));
+
+//        String s = "a12b45c34";
+//        System.out.println(s.replaceAll("[0-9]",""));
+
+//        String s = "a12a45a34";
+//        System.out.println(s.replace("a","0"));
+
+//        String s = " j ava ";
+//        System.out.println(s.strip());
+//        System.out.println(s.trim());
+
+//        StringBuilder s = new StringBuilder("java");
+//        s.append("program");
+//        s.insert(0,"p");
+//        s.delete(0,1);
+//        s.deleteCharAt(0);
+//        s.replace(0,3,"0");
+//        System.out.println(s.reverse());
+//        System.out.println(s.charAt(0));
+//        System.out.println(s.length());
+//        System.out.println(s.capacity());
+//        System.out.println(s.indexOf("p"));
+//        System.out.println(s.lastIndexOf("p"));
+
+//        String s = "hello";
+//        String r = "";
+//        int n = s.length();
+//        for(int i=n-1; i>=0; i--){
+//            r += s.charAt(i);
+//        }
+//        System.out.println(r);
+
+//        String s = "hello";
+//        char[] c = s.toCharArray();
+//        int left =0;
+//        int right = s.length()-1;
+//        while(left<right){
+//            char temp = c[left];
+//            c[left]=c[right];
+//            c[right] = temp;
+//            left++;
+//            right--;
+//        }
+//
+//        System.out.println(c);
+
+//        int[] a = {1,2,5,10,20,50,100,200,500};
+//        int n = a.length;
+//        int[] b = new int[n];
+//        Scanner sc = new Scanner(System.in);
+//
+//        for(int i=0; i<n; i++){
+//            System.out.println("Number of"+a[i]);
+//            b[i]=sc.nextInt();
+//        }
+//        int sum = 0;
+//        for(int i=0; i<n; i++){
+//            sum  += b[i]*a[i];
+//        }
+//
+//        System.out.println("Total "+ sum);
+
+//        ArrayList<Integer> a = new ArrayList<>();
+//        a.addAll(Arrays.asList(1,2,2,2,3,3,3,5));
+//        System.out.println(a.indexOf(2));
+//        System.out.println(a.lastIndexOf(3));
+
+//        for(int i=0; i<26; i++){
+//            System.out.println((char)(i+97));
+//        }
+
+//        for(int i=0; i<9; i++){
+//            for(int j=0; j<9; j++){
+//                System.out.println(i+""+j+""+i);
+//            }
+//        }
+
+//        for(int i=1; i<6; i++){
+//            for(int j=1; j<6; j++) {
+//                System.out.print(i);
+//            }
+//            System.out.println();
+//        }
+
+//        for(int i=1; i<6; i++){
+//            for(int j=1; j<6; j++) {
+//                System.out.print(j);
+//            }
+//            System.out.println();
+//        }
+
+//        for(int i=1; i<6; i++){
+//            for(int j=1; j<6; j++) {
+//                System.out.print((char)+(i+64));
+//            }
+//            System.out.println();
+//        }
+
+//        for(int i=1; i<6; i++){
+//            for(int j=1; j<6; j++) {
+//                System.out.print((char)+(j+64));
+//            }
+//            System.out.println();
+//        }
+
+//        String s = "java";
+//        char[] c = s.toCharArray();
+//        int n = s.length();
+//        for(int i=0; i<n; i++){
+//            for(int j=0; j<n; j++) {
+//                System.out.print(c[i]+" ");
+//            }
+//            System.out.println();
+//        }
+
+//        String s = "java";
+//        char[] c = s.toCharArray();
+//        int n = s.length();
+//        for(int i=0; i<n; i++){
+//            for(int j=0; j<n; j++) {
+//                System.out.print(c[j]+" ");
+//            }
+//            System.out.println();
+//        }
+
+//        String s = "java";
+//        char[] c = s.toCharArray();
+//        int n = s.length();
+//        for(int i=n-1; i>=0; i--){
+//            for(int j=n-1; j>=0; j--) {
+//                System.out.print(c[i]+" ");
+//            }
+//            System.out.println();
+//        }
+
+//        int n = 4;
+//        for(int i=n; i>=1; i--){
+//            for(int j=n; j>=1; j--) {
+//                System.out.print(i+" ");
+//            }
+//            System.out.println();
+//        }
+
+//        int n = 5;
+//        for(int i=1; i<=n; i++){
+//            for(int j=1; j<=i; j++) {
+//                System.out.print(j+" ");
+//            }
+//            System.out.println();
+//        }
+
+//        int n = 5;
+//        for(int i=1; i<=n; i++){
+//            for(int j=n; j>=i; j--) {
+//                System.out.print(i + " ");
+//            }
+//            System.out.println();
+//        }
+
+//        String s = "java";
+//        char[] c = s.toCharArray();
+//        int n = s.length();
+//        for(int i=0; i<=n; i++){
+//            for(int j=n; j>i; j--) {
+//                System.out.print(c[i] + " ");
+//            }
+//            System.out.println();
+//        }
+
+
+    }
+
+}
