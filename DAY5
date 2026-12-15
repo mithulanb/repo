@@ -1,0 +1,63 @@
+//public class Main {
+//    String name;
+//    int age;
+//    String branch;
+
+//    static class Node {
+//        int val;
+//        Node next;
+//
+//        Node(int val) {
+//            this.val = val;
+//        }
+//    }
+//
+//    static Node build(int... values) {
+//        Node head = null, tail = null;
+//        for (int value : values) {
+//            Node node = new Node(value);
+//            if (head == null) {
+//                head = node;
+//            } else {
+//                tail.next = node;
+//            }
+//            tail = node;
+//        }
+//        return head;
+//    }
+//
+//    static void display(Node head) {
+//        Node temp = head;
+//        while (temp != null) {
+//            System.out.print(temp.val + " -> ");
+//            temp = temp.next;
+//        }
+//        System.out.println("null");
+//    }
+//
+//    public static void main(String[] args) {
+//        Main s1 = new Main();
+//        s1.name = "aksh";
+//        s1.age = 20;
+//        s1.branch = "cse";
+//        System.out.println(s1.name + s1.age + s1.branch);
+//
+//        Main s2 = new Main();
+//        s2.name = "scott";
+//        s2.age = 21;
+//        s2.branch = "ecm";
+//        System.out.println(s2.name + s2.age + s2.branch);
+//
+//        Node n1 = new Node(10);
+//        Node n2 = new Node(20);
+//        Node n3 = new Node(30);
+//        Node n4 = new Node(40);
+//        n1.next = n2;
+//        n2.next = n3;
+//        n3.next = n4;
+//        System.out.println("Sum: " + (n1.val + n2.val + n3.val + n4.val));
+//
+//        Node head = build(10, 20, 30);
+//        display(head);
+//    }
+}
