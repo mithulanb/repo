@@ -1,0 +1,216 @@
+import java.util.*;
+//class Node {
+//    int data;
+//    Node next;
+//
+//    Node(int data) {
+//        this.data = data;
+//        this.next = null;
+//    }
+//}
+
+//class LinkedListStack {
+//    private Node top = null;
+//
+//    public boolean isEmpty() {
+//        return top == null;
+//    }
+//
+//    public void push(int value) {
+//        Node newNode = new Node(value);
+//        newNode.next = top;
+//        top = newNode;
+//    }
+//
+//    public int pop() {
+//        if (isEmpty()) {
+//            System.out.println("Stack Underflow");
+//        }
+//        int value = top.data;
+//        top = top.next;
+//        return value;
+//    }
+//
+//    public int peek() {
+//        if (isEmpty()) {
+//            System.out.println("Stack is empty");
+//        }
+//        return top.data;
+//    }
+//}
+
+public class Main {
+
+    // void recursive
+
+    static int count = 1;
+    
+//    static void method(int n){
+//        System.out.println(count);
+//        count++;
+//        if(count<=n){
+//            method(n);
+//        }
+//    }
+
+//    static int method(int n){
+//        System.out.println(count);
+//        count++;
+//        if(count<=n){
+//            method(n);
+//        }
+//        return 0;
+//    }
+
+//    static int method(int n){
+//        System.out.println(count);
+//        count++;
+//        if(count==n){
+//            return 0;
+//        }
+//        return method(n);
+//    }
+
+    // Sum
+    
+    static int sum = 0;
+
+    static int method(int n){
+        sum += count;
+        count++;
+        if(count>n){
+            return sum;
+        }
+        return method(n);
+    }
+
+
+    public static void main(String[] args) {
+//        LinkedListStack stack = new LinkedListStack();
+//
+//        stack.push(10);
+//        stack.push(20);
+//        stack.push(30);
+//
+//        System.out.println("Top element: " + stack.peek());
+//        System.out.println("Popped: " + stack.pop());
+//        System.out.println("New top: " + stack.peek());
+
+        // reverse string
+
+//        String str = "hello";
+//        Stack<Character> stack = new Stack<>();
+//
+//        for (int i = 0; i < str.length(); i++) {
+//            stack.push(str.charAt(i));
+//        }
+//
+//        StringBuilder reversed = new StringBuilder();
+//        while (!stack.isEmpty()) {
+//            reversed.append(stack.pop());
+//        }
+//
+//        System.out.println("Original: " + str);
+//        System.out.println("Reversed: " + reversed.toString());
+
+        //Reverse array
+
+//        int[] arr = {10, 20, 30, 40, 50};
+//        Stack<Integer> stack = new Stack<>();
+//
+//        for (int num : arr) {
+//            stack.push(num);
+//        }
+//
+//        for (int i = 0; i < arr.length; i++) {
+//            arr[i] = stack.pop();
+//        }
+//
+//        System.out.println("Reversed Array: " + Arrays.toString(arr));
+
+        //Valid parantheses
+
+//        String s = "{[()]}";
+//        Stack<Character> stack = new Stack<>();
+//        boolean isValid = true;
+//
+//        for (char c : s.toCharArray()) {
+//            if (c == '(' || c == '{' || c == '[') {
+//                stack.push(c);
+//            }
+//            else {
+//                if (stack.isEmpty()) {
+//                    isValid = false;
+//                    break;
+//                }
+//                char top = stack.pop();
+//                if ((c == ')' && top != '(') ||
+//                        (c == '}' && top != '{') ||
+//                        (c == ']' && top != '[')) {
+//                    isValid = false;
+//                    break;
+//                }
+//            }
+//        }
+//
+//        if (!stack.isEmpty()) {
+//            isValid = false;
+//        }
+//
+//        System.out.println("Input: " + s);
+//        System.out.println("Is Valid: " + isValid);
+
+        //Remove All Adjacent Duplicates In String
+
+//        String s = "abbaca";
+//        Stack<Character> stack = new Stack<>();
+//
+//        for (char c : s.toCharArray()) {
+//            if (!stack.isEmpty() && stack.peek() == c) {
+//                stack.pop();
+//            }
+//            else {
+//                stack.push(c);
+//            }
+//        }
+//
+//        StringBuilder result = new StringBuilder();
+//        while (!stack.isEmpty()) {
+//            result.append(stack.removeLast());
+//        }
+//
+//        System.out.println("Input: " + s);
+//        System.out.println("Output: " + result.toString());
+
+
+//        String[] ops = {"5", "2", "C", "D", "+"};
+//        Deque<Integer> stack = new ArrayDeque<>();
+//
+//        for (String op : ops) {
+//            if (op.equals("C")) {
+//                stack.pop();
+//            } else if (op.equals("D")) {
+//                stack.push(stack.peek() * 2);
+//            } else if (op.equals("+")) {
+//                int last = stack.pop();
+//                int secondLast = stack.peek();
+//                int sum = last + secondLast;
+//
+//                stack.push(last);
+//                stack.push(sum);
+//            } else {
+//                stack.push(Integer.parseInt(op));
+//            }
+//        }
+//
+//        int totalScore = 0;
+//        for (int score : stack) {
+//            totalScore += score;
+//        }
+//
+//        System.out.println("Total Score: " + totalScore);
+
+        System.out.println(method(20));
+
+    }
+}
