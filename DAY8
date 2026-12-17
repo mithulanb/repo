@@ -1,1 +1,222 @@
+import java.util.*;
 
+public class Main {
+
+    static class Node{
+        int data;
+        Node left,right;
+        Node(int data){
+            this.data=data;
+        }
+    }
+
+    static void inorder(Node head){
+        if(head==null) return;
+        inorder(head.left);
+        System.out.println(head.data+" ");
+        inorder(head.right);
+    }
+
+    // Factorial
+//
+//    static int prod = 1;
+//
+//    static int fact(int n){
+//
+//        if(n>=1){
+//            prod *= n;
+//            fact(n-1);
+//        }
+//        return prod;
+//    }
+
+    //print even
+
+//    static void even(int n){
+//
+//        if(n%2==0){
+//            System.out.println(n);
+//        }
+//        if(n>=0){
+//            even(n-1);
+//        }
+//    }
+
+    //print odd
+
+//    static void odd(int n){
+//
+//        if(n%2!=0){
+//            System.out.println(n);
+//        }
+//        if(n>0){
+//            odd(n-1);
+//        }
+//    }
+
+    //print odd from 1 to n
+
+//    static void odd(int n){
+//
+//        if(n>0){
+//            odd(n-1);
+//        }
+//        if(n%2!=0){
+//            System.out.println(n);
+//        }
+//
+//    }
+
+    //print even from 1 to n
+
+//    static void even(int n){
+//
+//        if(n>0){
+//            even(n-1);
+//        }
+//        if(n%2==0){
+//            System.out.println(n);
+//        }
+//
+//    }
+
+    //multiplication table from 1-n
+
+//    static int i = 0;
+//    static void mult(int n){
+//        i++;
+//        System.out.println(i*n);
+//        if(10>i){
+//            mult(n);
+//        }
+//    }
+
+    //multiplication table from 1-n
+
+//    static int i = 11;
+//    static void mult(int n){
+//        i--;
+//        System.out.println(i*n);
+//        if(i>1){
+//            mult(n);
+//        }
+//    }
+
+    // reverse number
+
+//    static int rev = 0;
+//    static int rev(int n){
+//        int last = n%10;
+//        rev = rev*10+last;
+//        n=n/10;
+//        if(n>0){
+//            rev(n);
+//        }
+//        return rev;
+//    }
+
+    //palindrome
+//
+//    static int rev = 0;
+//    static int rev(int n){
+//        int last = n%10;
+//        rev = rev*10+last;
+//        n=n/10;
+//        if(n>0){
+//            rev(n);
+//        }
+//        return rev;
+//    }
+
+    //print array
+
+//    static void print(int[] a, int i){
+//        if(i<0) return;
+//        System.out.println(a[i]+" ");
+//        print(a, i-1);
+//    }
+
+    //count target
+
+//    static int count(int[] a, int i, int target){
+//        if(i==a.length) return 0;
+//        int found = 0;
+//        if(a[i]==target) found=1;
+//        return found+count(a,i+1,target);
+//    }
+
+    //return target index
+
+//    static int found(int[] a, int i, int target){
+//        if(i==a.length) return 0;
+//        if(a[i]==target) return i;
+//        return found(a,i+1,target);
+//    }
+
+
+//    static List<String> build(int n){
+//        List<String> ans = new ArrayList<>();
+//        ans.add("");
+//        System.out.println("Before");
+//        System.out.println("ans ="+ans);
+//        for(int i=0; i<n; i++){
+//            List<String> next = new ArrayList<>();
+//            for(String s:ans){
+//                for(char c:"01".toCharArray()){
+//                    next.add(s+c);
+//                }
+//            }
+//            ans=next;
+//            System.out.println((i+1)+"iteration");
+//            System.out.println("ans ="+ans);
+//        }
+//        return  ans;
+//    }
+
+
+    public static void main(String[] args) {
+
+//        fact(10);
+//        even(10);
+//        odd(10);
+
+//        int reverse=1234;
+//        if(rev(reverse)==reverse){
+//            System.out.println("true");
+//        }
+//        else{
+//            System.out.println("flase");
+//        }
+
+//        int[] a = {1,2,3,4,5,};
+//        print(a, a.length-1);
+
+//        int[] a = {1,2,3,4,5,};
+//        System.out.println(count(a, 0, 2));
+
+//        int[] a = {1,2,3,4,5,};
+//        System.out.println(found(a, 0, 4));
+
+//        System.out.println(build(3));
+
+        //fibonacci
+
+//        int first = 0;
+//        int second = 1;
+//        for(int i=0; i<10; i++){
+//            int temp=first+second;
+//            System.out.println(first+" ");
+//            first=second;
+//            second=temp;
+//
+//        }
+
+        Node root = new Node(1);
+        root.left = new Node(2);
+        root.right = new Node(3);
+        root.left.left = new Node(4);
+        root.left.right = new Node(5);
+//        System.out.println("Root: "+root.data);
+        inorder(root);
+    }
+}
